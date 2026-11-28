@@ -263,15 +263,50 @@
 
 0027624c:
 .undef	e_Copier
-00276268:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_MovingBrush
-00276284:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Camera
-002762a0:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Teleport
-002762bc:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_WatchPlayers
-00276300:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_EnemySpawner
 .undef
 .undef
@@ -287,59 +322,231 @@
 .undef
 .undef
 .undef	check EnemySpawner ID
-002763b4:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Cutscene
-002763c8:
+.undef
+.undef
+.undef
+.undef
 .undef	e_ParticlesHolder
-002763e4:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_EnemyMarker
-00276400:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_DoorController
-0027641c:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Marker
-00276438:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Trigger
-00276454:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_MusicChanger
-00276470:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_SoundHolder
-0027648c:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Damager
-002764a8:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_MessageHolder
-002764c4:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_PlayerMarker
-002764e0:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_WorldLink
-002764fc:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Touchfield
-00276518:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Switch
-00276534:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Vehicle
-00276550:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_ModelHolder2
-0027656c:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_ModelDestruction
-00276588:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Bouncepad
-002765a4:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_RollingStone
-002765c0:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_DestroyableArhitecture
-002765dc:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Arrow
-002765f8:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Lockdown
-00276638:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_WarpPlayers
-00276654:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_MPFlag
-0027668c:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_ParWatcher
-002766a8:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_FMVPlayer
-002766c0:
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	e_Load
 
 
@@ -914,7 +1121,46 @@
 .undef
 .undef
 .undef	KAMIKAZE MK II
-001e6c50:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	MINI SAM
 .undef
 .undef
@@ -1774,7 +2020,35 @@
 #	--- AMMO
 001fbc98:
 .undef	Fun_AmmoValues
-001fbd10:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Ammo Pickup Count
 .undef
 .undef
@@ -1783,7 +2057,20 @@
 .undef
 .undef	// load value
 .undef	// store value
-001fbd68:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Ammo Max Count
 .undef
 .undef
@@ -1792,7 +2079,18 @@
 .undef
 .undef	// load value
 .undef	// store value
-001fbdb8:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Ammo Green Ammo Pack
 .undef
 .undef
@@ -1801,7 +2099,18 @@
 .undef
 .undef	// load value
 .undef	// store value
-001fbe08:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Ammo Red Ammo Pack
 .undef
 .undef
@@ -1971,7 +2280,28 @@
 #	- TRIGGER
 001e0e50:
 .undef	Fun_TriggerCount
-001e0eac:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	// is Normal Enemy?
 .undef
 .undef
@@ -1979,9 +2309,39 @@
 .undef	// add one
 .undef	// save triggs
 .undef	// load TriggerCount
-001e0ef4:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	// V0 != TriggerCount
-001e0f4c:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	// load TriggerCount
 .undef
 .undef
@@ -2006,17 +2366,42 @@
 00128a80:
 .undef	ScreensNumber_Save
 
-002c22d0:
-.undef	Fun_Boot_ScreenMode
-002c233c:
-.undef	video mode 1
-.undef	video mode 2
-002c1c50:
-.undef	Fun_ScreenMode
 002c21d8:
 .undef	Fun_ScreenMode_FMV
 002c2278:
 .undef	Fun_ScreenMode_Game
+002c22d0:
+.undef	Fun_Boot_ScreenMode
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	video mode 1
+.undef	video mode 2
+002c1c50:
+.undef	Fun_ScreenMode
 
 #	GAME
 00105858:
@@ -2216,7 +2601,19 @@
 .word	RenderEngine_Instances
 .word	RenderEngine_GameItems
 .word	RenderEngine_Cameras
-003442f0:
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
 .word	g_ScreenNumber
 .word	g_FadeIn
 .word	g_FramesSkip
@@ -2615,7 +3012,22 @@
 
 001d4240:
 .undef	CUTSCENE
-001d4284:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Cutscene_Trigger
 .undef
 .undef
@@ -2650,9 +3062,71 @@
 .undef
 .undef
 .undef	Cutscene_RequestEndCutscene
-001d4388:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Cutscene_SubtitleRequest
-001d4410:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Cutscene_Nope
 .undef	Cutscene_Go
 
@@ -2661,7 +3135,7 @@
 
 
 003b1350:
-.undef	CutsceneTriggers
+.word	CutsceneTriggers
 
 #	-- GIBS
 00174ec0:
@@ -2672,9 +3146,49 @@
 
 0023b190:
 .undef	Fun_GibsType
-0023b1c0:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Fun_BloodyGibs
-0023b240:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	// Frozen
 .undef
 .undef	// None
@@ -2707,18 +3221,97 @@
 .undef	SysSetupScreen_PTB
 0027c54c:
 .undef	ScreenMode_TwoPlayer
-0027c564:
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	ScreenMode_ThreePlayer
-0027c5c0:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	ScreenMode_FourPlayer
-0027c630:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	ScreenMode_Online
-0027c668:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	ScreenMode_OnePlayer
 
 0027d960:
 .undef	Fun_HudPosition
-0027d9a8:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	// Y-Axis
 .undef
 .undef	is offline

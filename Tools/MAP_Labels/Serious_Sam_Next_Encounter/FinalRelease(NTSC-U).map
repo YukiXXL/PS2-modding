@@ -1,0 +1,3293 @@
+#	PS2 Memory Map
+#	Serious Sam: Next Encounter
+
+00100000:
+.undef	indata
+00100008:
+.undef	ENTRYPOINT
+001002a8:
+.undef	main
+002a1f30:
+.undef	_main
+00329bd8:
+.undef	Fun_DebugTextWrite
+
+
+#	BOOT
+00276760:
+.undef	Boot
+
+00276878:
+.undef	Fun_ShowBootScreens
+
+
+003bdc28:
+.word	BOOT_Legal
+.word	BOOT_TYPE	;0=TEXTURE;1=VIDEO
+.word
+.word	BOOT_Publisher
+.word	BOOT_TYPE	;0=TEXTURE;1=VIDEO
+.word
+.word	BOOT_Climax
+.word	BOOT_TYPE	;0=TEXTURE;1=VIDEO
+.word
+.word	BOOT_Croteam
+.word	BOOT_TYPE	;0=TEXTURE;1=VIDEO
+.word
+.word	BOOT_SamLogo
+.word	BOOT_TYPE	;0=TEXTURE;1=VIDEO
+.word
+.word	BOOT_Title
+.word	BOOT_TYPE	;0=TEXTURE;1=VIDEO
+
+#	- GAME SCENE
+0010f318:
+.undef	Fun_GameScene_Save
+
+002728f0:
+.undef	GameScene_MainMenu
+00272af0:
+.undef	GameScene_Loading
+
+
+0039b0c8:
+.word	GameScene_1
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	GameScene_2
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	GameScene_5
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	GameScene_3
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	GameScene_4
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	GameScene_6
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	GameScene_7
+
+#	-- GAME SCENE 1
+00336810:
+.undef	GS1 "Boot Scene"
+
+00276ef0:
+.undef	GS1_LanguageSelect
+
+#	-- GAME SCENE 2
+00336820:
+.undef	GS2 "Credits Scene"
+00277420:
+.undef	GS2_CreditsScene
+
+#	-- GAME SCENE 3
+00336870:
+.undef	GS3 "FrontEndScene"
+
+00278ea8:
+.undef	GS3_FrontEndScene
+00278fe0:
+.undef	menu music ID
+
+#	-- GAME SCENE 4
+003368e8:
+.undef	GS4 "GameScene"
+00279330:
+.undef	GS4_GameScene
+
+#	-- GAME SCENE 5
+00336830:
+.undef	GS5 "Collision Test"
+00277ea0:
+.undef	GS5_CollisionTest
+
+#	-- GAME SCENE 6
+003369e0:
+.undef	GS6 "InitMenu"
+0027f250:
+.undef	GS6_InitMenu
+
+#	-- GAME SCENE 7
+003369f0:
+.undef	GS7 "EngineTest"
+
+0027f9e8:
+.undef	GS7_EngineTest
+0027fb5c:
+.undef	// Y-axis
+.undef
+.undef
+.undef	// Radius
+
+
+003bdd98:
+.byte	"Collision Test"
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+
+#	- BOOLEAN
+00105d78:
+.undef	Fun_BooleanWrite
+00106cb0:
+.undef	Fun_BooleanSave
+
+
+
+#	ENTITIES
+001046e0:
+.undef	Fun_GetEntityValue
+
+00274db8:
+.undef	Fun_EntitiesSpawn
+00274eb0:
+.undef	is item
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	is enemy
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	is other
+
+00275e24:
+.undef	e_Copier
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_MovingBrush
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Camera
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Teleport
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_WatchPlayers
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_EnemySpawner
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load EnemySpawner ID
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	check EnemySpawner ID
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Cutscene
+.undef
+.undef
+.undef
+.undef
+.undef	e_ParticlesHolder
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_EnemyMarker
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_DoorController
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Marker
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Trigger
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_MusicChanger
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_SoundHolder
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Damager
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_MessageHolder
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_PlayerMarker
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_WorldLink
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Touchfield
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Switch
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Vehicle
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_ModelHolder2
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_ModelDestruction
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Bouncepad
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_RollingStone
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_DestroyableArhitecture
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Arrow
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Lockdown
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_WarpPlayers
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_MPFlag
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_ParWatcher
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_FMVPlayer
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	e_Load
+
+
+003bd120:
+.word	Entity0_Copier
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity1_Teleport
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity2_WatchPlayers
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity3_EnemySpawner
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity4_DoorController
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity5_Marker
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity6_MovingBrush
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity7_Trigger
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity8_MusicChanger
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity9_SoundHolder
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	EntityA_Damager
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	EntityB_Camera
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	EntityC_MessageHolder
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	EntityD_PlayerMarker
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	EntityE_EnemyMarker
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	EntityF_WorldLink
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity10_TouchField
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity11_Switch
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity12_Vehicle
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity13_ModelHolder2
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity14_ModelDestruction
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity15_Bouncepad
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity16_RollingStone
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity17_DestroyableArhitecture
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity18_Arrow
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity19_Lockdown
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity1A_WarpPlayers
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity1B_Cutscene
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity1C_Cutscene
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity1D_ParticlesHolder
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity1E_MPFlag
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity1F_ParWatcher
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Entity20_FMVPlayer
+
+#	- ENEMY SPAWNER
+001d7880:
+.undef	Fun_EnemySpawner
+
+001d7968:
+.undef	EnemySpawner
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load TotalCount
+
+001d7b90:
+.undef	EnemySpawnerCheck
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	SpawnerType_Simple
+.undef
+.undef
+.undef
+.undef	SpawnerType_Respawner(Single)
+.undef
+.undef
+.undef
+.undef	SpawnerType_Respawner(Group)
+.undef
+.undef
+.undef
+.undef	SpawnerType_Checking
+
+001d7c58:
+.undef	Fun_AddrEnemySpawner
+
+001d7de8:
+.undef	// Load the Total Count
+
+00275ac8:
+.undef	Fun_EnemySpawn
+
+00391500:
+.word	eEnemySpawner
+
+
+00627500:
+.word	EnemySpawner_NumOfEnemySpawners
+.word	EnemySpawner_NumOfEnemies
+
+#	-- MINIONS
+001771a8:
+.undef	Minion_Killed
+001ef528:
+.undef	Minion_Kill
+
+001f4940:
+.undef	Minion_Difficulty
+001f4a20:
+.undef	// load HP
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// save HP
+001f8108:
+.undef	Minion_AutoKill
+
+001f03f0:
+.undef	Minion_Damage
+001f04a4:
+.undef	Damage by Minion
+.undef
+.undef	Damage by Player
+001fa5d8:
+.undef	Minion_TakeDamage
+
+001e6d08:
+.undef	Fun_MinionModelLoad
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	KAMIKAZE
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	KAMIKAZE MK II
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	MINI SAM
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	NO MINION MODEL
+.undef
+.undef	SIRIAN WEREBULL
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	REEBAN TOOTH FISH
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	MECHA-ARACHNOID
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ALDURAN REPTILOID (GREEN)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ALDURAN REPTILOID (RED)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	BIO-MECHANOID (MINOR)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	BIO-MECHANOID (MAJOR)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	BEHEADED ROCKETEER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	BEHEADED FIRECRACKER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	BEHEADED BOMBERMAN
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	WEREBULL (JUVENILE)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	WITCH HARPY
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	TWEEDLE DUM DUM
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	DIB DIB DUM DUM
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	DUM DUM
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	KLEER KNIGHT
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	PORCINE BERSERKER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	LEGIONNAIRE ANT
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	LEGIONNAIRE ANT LEADER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	CHARIOT HARPY
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	DEVIL STALLION
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ELEPHANT GUNNER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	WICKER MAN
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	TEMPLE GUARDIAN
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	LEIKUNG WARRIOR
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	PHOENIX BOMBER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	MONKEY ZOMBIE
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	GUANDI SORCERER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	OCTOCHOP
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ATLANTEAN
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	CARCINUS LURKER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	KILLERMARI
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	KILLERMARI RIDER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ATLANTEAN DEPTHLURKER
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	DIABLOTAUR
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	EMPEROR HYDRA (FIRE)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	EMPEROR HYDRA (DRILL)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	EMPEROR HYDRA (LASER)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	SIRIAN DARKLORD
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	EMPEROR HYDRA
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	GIANT HORNET
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	MinionModelLoad_Return
+
+
+003b31a0:
+.word	eMinionModel0_Kamikaze
+.word	eMinionModel1_Kamikaze MK II
+.word	eMinionModel2_Mini Sam
+.word	eMinionModel3_Marsh Hopper	;Crash
+.word	eMinionModel4_Giant Hornet	;Crash
+.word	eMinionModel5_Sirian Werebull
+.word	eMinionModel6_Reeban Tooth Fish
+.word	eMinionModel7_Mecha-Arachnoid
+.word	eMinionModel8_Alduran Reptiloid (Green)
+.word	eMinionModel9_Alduran Reptiloid (Red)
+.word	eMinionModelA_Bio-Mechanoid (Minor)
+.word	eMinionModelB_Bio-Mechanoid (Major)
+.word	eMinionModelC_Beheaded Rocketeer
+.word	eMinionModelD_Beheaded Firecracker
+.word	eMinionModelE_Beheaded Bomberman
+.word	eMinionModelF_Werebull (Juvenile)
+.word	eMinionModel10_Dib Dib Dum Dum
+.word	eMinionModel11_Dum Dum Large
+.word	eMinionModel12_Kleer Knight
+.word	eMinionModel13_Witch Harpy
+.word	eMinionModel14_Tweedle Dum Dum
+.word	eMinionModel15_Dum Dum Small
+.word	eMinionModel16_Porcine Berserker
+.word	eMinionModel17_Legionnaire Ant
+.word	eMinionModel18_Chariot Harpy
+.word	eMinionModel19_Devil Stallion
+.word	eMinionModel1A_Elephant Gunner
+.word	eMinionModel1B_Legionnaire Ant Leader
+.word	eMinionModel1C_Wicker Man
+.word	eMinionModel1D_Temple Guardian
+.word	eMinionModel1E_Leikung Warrior
+.word	eMinionModel1F_Phoenix Bomber
+.word	eMinionModel20_Monkey Zombie
+.word	eMinionModel21_Guandi Sorcerer
+.word	eMinionModel22_Octochop	;Also used in Geothermal Tunnels
+.word	eMinionModel23_Atlantean
+.word	eMinionModel24_Carcinus Lurker
+.word	eMinionModel25_Killermari	;Geothermal Tunnels
+.word	eMinionModel26_Killermari Rider
+.word	eMinionModel27_Atlantean Depthlurker	;Geothermal Tunnels
+.word	eMinionModel28_Diablotaur
+.word	eMinionModel29_Emperor Hydra (Drill)
+.word	eMinionModel2A_Sirian Darklord
+.word	eMinionModel2B_Emperor Hydra (Fire)
+.word	eMinionModel2C_Emperor Hydra (Laser)
+.word	eMinionModel2D_Emperor Hydra
+
+003bd650:
+.word	eMinion0_Kamikaze
+.word	eMinion1_Kamikaze MK II
+.word	eMinion2_Mini Sam
+.word	eMinion3_Marsh Hopper	;Crash
+.word	eMinion4_Giant Hornet	;Temple of Mars
+.word	eMinion5_Sirian Werebull
+.word	eMinion6_Reeban Tooth Fish
+.word	eMinion7_Mecha-Arachnoid
+.word	eMinion8_Alduran Reptiloid (Green)
+.word	eMinion9_Alduran Reptiloid (Red)
+.word	eMinionA_Bio-Mechanoid (Minor)
+.word	eMinionB_Bio-Mechanoid (Major)
+.word	eMinionC_Beheaded Rocketeer
+.word	eMinionD_Porcine Berserker
+.word	eMinionE_Legionnaire Ant
+.word	eMinionF_Chariot Harpy
+.word	eMinion10_Devil Stallion
+.word	eMinion11_Elephant Gunner
+.word	eMinion12_Legionnaire Ant Leader
+.word	eMinion13_Wicker Man
+.word	eMinion14_Temple Guardian
+.word	eMinion15_Leikung Warrior
+.word	eMinion16_Phoenix Bomber
+.word	eMinion17_Monkey Zombie
+.word	eMinion18_Guandi Sorcerer
+.word	eMinion19_Octochop	;Also used in Geothermal Tunnels
+.word	eMinion1A_Atlantean
+.word	eMinion1B_Carcinus Lurker
+.word	eMinion1C_Killermari	;Geothermal Tunnels
+.word	eMinion1D_Killermari Rider
+.word	eMinion1E_Atlantean Depthlurker	;Geothermal Tunnels
+.word	eMinion1F_Diablotaur
+.word	eMinion20_Emperor Hydra
+.word	eMinion21_Sirian Darklord
+.word	eMinion22_Werebull (Juvenile)	;Via Aurelia
+.word	eMinion23_Dib Dib Dum Dum
+.word	eMinion24_Dum Dum Large
+.word	eMinion25_Kleer Knight
+.word	eMinion26_Witch Harpy
+.word	eMinion27_Tweedle Dum Dum
+.word	eMinion28_Dum Dum Small
+.word	eMinion29_
+.word	eMinion2A_
+.word	eMinion2B_
+.word	eMinion2C_
+.word	eMinion2D_
+.word	eMinion2E_
+.word	eMinion2F_
+.word	eMinion30_
+.word	eMinion31_
+.word	eMinion32_
+.word	eMinion33_
+.word	eMinion34_
+.word	eMinion35_
+.word	eMinion36_
+.word	eMinion37_
+.word	eMinion38_
+.word	eMinion39_
+.word	eMinion3A_
+.word	eMinion3B_Beheaded Firecracker
+.word	eMinion3C_Beheaded Bomberman
+
+#	-- MINION AI
+001f1618:
+.undef	Fun_AI_Dumb
+0037a790:
+.word	DumbAI
+0032c3c0:
+.undef	cDumbAI
+
+003816d8:
+.word	TweedleDumDumAI
+0032f188:
+.undef	cTweedleDumDumAI
+
+0017cc40:
+.undef	AI_Harpy
+0018b8b0:
+.undef	Fun_AI_Harpy
+00381608:
+.word	TongueHarpyAI
+0032f0f8:
+.undef	cTongueHarpyAI
+
+#	- ITEMS (MODELS)
+00226778:
+.undef	Fun_ItemSpawnMP
+
+00275410:
+.undef	Fun_ItemSpawn
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load item model
+00275504:
+.undef	ItemSpawn_Load_1
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ItemSpawn_Load_2
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ItemSpawn_Load_3
+00275588:
+.undef	ItemSpawn_Check
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	HP+10	;a1 = 01
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	HP+25	;a1 = 02
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	HP+50	;a1 = 03
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	HP+100	;a1 = 04
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	AR+5	;a1 = 05
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	AR+25	;a1 = 06
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	AR+50	;a1 = 07
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	AR+100	;a1 = 08
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	AR+200	;a1 = 09
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SERIOUS SKATES	;a1 = 0A
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SERIOUS INVULNERABILITY	;a1 = 0B
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SERIOUS DAMAGE	;a1 = 0C
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SERIOUS SMARTBOMB	;a1 = 0D
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SERIOUS BUBBLEGUM	;a1 = 0E
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SERIOUS RING	;a1 = 0F
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SERIOUS GLASSES	;a1 = 10
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	9MM BULLETS	;a1 = 13
+.undef
+.undef
+.undef	RICOCHET BULLETS	;a1 = 14
+.undef
+.undef
+.undef
+.undef	is SinglePlayer	;item ID
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	is Multiplayer	;item ID = 9mm bullets
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	HOMING BULLETS	;a1 = 15
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SHOTGUN SHELLS	;a1 = 16
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SNIPER BULLETS	;a1 = 17
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	NAPALM	;a1 = 18
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	LIQUID NITROGEN	;a1 = 19
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	LAUGHING GAS	;a1 = 1A
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	LIMPET GRENADES	;a1 = 1C
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SPIDER MINES	;a1 = 1D
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	GRENADES	;a1 = 1B
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	ROCKETS	;a1 = 1E
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	HEAT SEEKING ROCKETS	;a1 = 1F
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SONIC ROCKETS	;a1 = 20
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	POWER CELLS	;a1 = 21
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	CANNON BALLS	;a1 = 22
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	CHAINSAW	;a1 = 23
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	DESERT EAGLE	;a1 = 24
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	UZI	;a1 = 25
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SHOTGUN	;a1 = 26
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	MINIGUN	;a1 = 27
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	ROCKET LAUNCHER	;a1 = 28
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	GRENADE LAUNCHER	;a1 = 29
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	FLAMER	;a1 = 2A
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SNIPER RIFLE	;a1 = 2B
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SIRIAN POWER GUN	;a1 = 2C
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SBC CANNON	;a1 = 2D
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	SERIOUS BOMB	;a1 = 37
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	GREEN AMMOPACK	;a1 = 11
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	RED AMMOPACK	;a1 = 12
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	HP+5 AND OTHER	;a1 = 0 and 2E-36
+.undef
+.undef
+.undef	// item visual model
+.undef
+.undef
+.undef	UNKNOWN ITEM
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ItemSpawn_Return
+
+
+003bcfc0:
+.word	eItem00_Health+5
+.word	eItem01_Health+10
+.word	eItem02_Health+25
+.word	eItem03_Health+50
+.word	eItem04_Health+100
+.word	eItem05_Armor+5
+.word	eItem06_Armor+25
+.word	eItem07_Armor+50
+.word	eItem08_Armor+100
+.word	eItem09_Armor+200
+.word	eItem0A_SeriousSkates
+.word	eItem0B_SeriousInvulnerability
+.word	eItem0C_SeriousDamage
+.word	eItem0D_SeriousSmartbomb
+.word	eItem0E_SeriousBubblegum
+.word	eItem0F_SeriousRing
+.word	eItem10_SeriousGlasses
+.word	eItem11_GreenAmmopack
+.word	eItem12_RedAmmopack
+.word	eItem13_9mmBullets
+.word	eItem14_RicochetBullets
+.word	eItem15_HomingBullets
+.word	eItem16_ShotgunShells
+.word	eItem17_SniperBullets
+.word	eItem18_Napalm
+.word	eItem19_LiquidNitrogen
+.word	eItem1A_LaughingGas
+.word	eItem1B_Grenades
+.word	eItem1C_LimpetGrenades
+.word	eItem1D_SpiderMines
+.word	eItem1E_Rockets
+.word	eItem1F_HeatSeekingRockets
+.word	eItem20_SonicRockets
+.word	eItem21_PowerCells
+.word	eItem22_CannonBalls
+.word	eItem23_Chainsaw
+.word	eItem24_DesertEagle
+.word	eItem25_Uzi
+.word	eItem26_Shotgun
+.word	eItem27_Minigun
+.word	eItem28_RocketLauncher
+.word	eItem29_GrenadeLauncher
+.word	eItem2A_Flamer
+.word	eItem2B_SniperRifle
+.word	eItem2C_SirianPowerGun
+.word	eItem2D_Cannon
+.word	eItem2E_KeyItem
+.word	eItem2F_KeyItem
+.word	eItem30_
+.word	eItem31_
+.word	eItem32_
+.word	eItem33_
+.word	eItem34_
+.word	eItem35_
+.word	eItem36_Treasure
+.word	eItem37_SeriousBomb
+.byte	"Models/enemies"
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+003bcee8:
+.byte	"Models/items"
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+
+#	-- WEAPONS AND AMMO
+
+#	--- AMMO
+001fbe48:
+.undef	Fun_AmmoValues
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Ammo Pickup Count
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef	// store value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Ammo Max Count
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef	// store value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Ammo Green Ammo Pack
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef	// store value
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Ammo Red Ammo Pack
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load value
+.undef	// store value
+
+001fc020:
+.undef	Fun_AmmoReset
+001fc060:
+.undef	Fun_AmmoPickUpGreenBag
+
+001fc1c8:
+.undef	Fun_WeaponAmmoDefault
+
+#	--- WEAPONS
+00221fd8:
+.undef	Fun_WeaponsSetup
+00222054:
+.undef	weapons number of other	;3 = switch between one/two
+.undef
+.undef	weapons number of Deagles/Uzis	;3 = switch between one/two
+0022214c:
+.undef	weapons duo
+002221f8:
+.undef	weapons get single
+.undef
+.undef
+.undef	weapons get dual
+
+00224b88:
+.undef	Fun_WeaponCHange_R1
+00224ce0:
+.undef	Fun_WeaponCHange_L1
+
+00225b38:
+.undef	Fun_WeaponPickUp
+
+001fb028:
+.undef	Fun_Weapon2ndModel
+
+
+003b8088:
+.word	WeaponReticule00_Drill
+.word	WeaponReticule01_SingleHawks
+.word	WeaponReticule02_Uzi
+.word	WeaponReticule03_Shotgun
+.word	WeaponReticule04_Minigun
+.word	WeaponReticule05_GrenadeLauncher
+.word	WeaponReticule06_RocketLauncher
+.word	WeaponReticule07_GasGun
+.word	WeaponReticule08_SniperRifle
+.word	WeaponReticule09_PowerGun
+.word	WeaponReticule0A_Cannon
+.word	WeaponReticule0B_SeriousBomb
+
+#	- SOUND HOLDER
+0011b428:
+.undef	Fun_SFX_Load
+0011b7f8:
+.undef	Fun_SFX_Load
+0011b8d8:
+.undef	Fun_SFX_Load
+0011b9b8:
+.undef	Fun_SFX_Load
+
+001dfd30:
+.undef	SoundHolder_StreamPlayer
+001dfe5c:
+.undef	// v0 = Address
+.undef
+.undef
+.undef	// load stream
+
+00112cd0:
+.undef	Fun_StreamLoad
+00112d28:
+.undef	load Stream
+
+00112f28:
+.undef	Fun_StreamLoader
+.undef
+.undef	// s1 = a0 (stream)
+.undef
+.undef
+.undef
+.undef
+.undef	// a1 = s1 (stream)
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// stream to left and fill with zeros
+.undef	// stream to right and fill with zeros
+.undef
+.undef
+.undef
+.undef	Stream Load
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	is Valid Stream
+
+00113078:
+.undef	Fun_StreamReset
+
+
+003e9b18:
+.word	Stream
+.word
+.float	MusicVolume_Light
+.float	MusicVolume_Medium
+.float	MusicVolume_Heavy
+.float	MusicVolume_Start
+.float	MusicVolFade_Light
+.float	MusicVolFade_Medium
+.float	MusicVolFade_Heavy
+
+#	- MUSIC CHANGER
+00113150:
+.undef	Fun_MusicStartSave
+
+001dd9b8:
+.undef	MusicChangerTrigger
+
+001dda20:
+.undef	MusicChangerStream
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// v1 = Address
+.undef
+.undef
+.undef
+.undef
+.undef	// a0 = Stream
+
+00112fd8:
+.undef	Fun_MusicStream_Save
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// s2 = a0 (stream)
+00113054:
+.undef	// save Stream
+
+#	- TRIGGER
+001e1000:
+.undef	Fun_TriggerCount
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// is Normal Enemy?
+.undef
+.undef
+.undef	// load triggs
+.undef	// add one
+.undef	// save triggs
+.undef	// load TriggerCount
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// V0 != TriggerCount
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load TriggerCount
+.undef
+.undef
+.undef
+.undef	TriggerCount reached
+001e11d0:
+.undef	BossKilled
+
+001e1240:
+.undef	Fun_TriggeringAllTargets
+
+
+
+#	GAME MAIN
+00106dc0:
+.undef	Fun_StringCopy
+
+001274c8:
+.undef	Frames Control
+00128d58:
+.undef	TextureQuality_Save
+00128c60:
+.undef	ScreensNumber_Save
+
+002c16d8:
+.undef	Fun_ScreenMode_FMV
+002c1778:
+.undef	Fun_ScreenMode_Game
+002c17d0:
+.undef	Fun_Boot_ScreenMode
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	video mode 1
+.undef	video mode 2
+002c1150:
+.undef	Fun_ScreenMode
+
+#	GAME
+00105840:
+.undef	Fun_LoadValue
+00105a48:
+.undef	Fun_Values
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Fun_Values
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Fun_Values
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Fun_Values
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Fun_Values
+00106bb8:
+.undef	Fun_Change
+
+001257d0:
+.undef	Fun_RenderEngine
+
+0020be98:
+.undef	GameStart
+0020cbd8:
+.undef	AI disabled save
+
+0025a0f0:
+.undef	Fun_Paused 1
+00259fb8:
+.undef	Fun_Paused 2
+
+00294b60:
+.undef	Fun_isGameRunning
+.undef
+.undef
+.undef
+.undef	Fun_GetLobbyState
+.undef
+.undef
+.undef
+.undef	Fun_SetLobbyState
+
+
+0036b6c8:
+.word	CurrentMovie
+0036b808:
+.word	Fake byte	;Made by YukiXXL
+.word
+.word
+.word
+.word
+.word
+.word	g_FreezeFPSModel
+.word	g_Restart	;1 = Force restarts level
+.word	g_Restart	;1 = Force restarts level
+.word	g_FirstScreen	;1 = Gets to the first screen
+.word	g_FinishLevel	;1 = Finishes level
+.word
+.word	g_Gamemode	;0 = SP; 1 = COOP; 2 = DM;...
+.word	g_PlayersNumber
+.word
+.word
+.word	Net_UseChat
+
+0033ccc0:
+.word	BUILD_VER
+0033cd54:
+.word	w_skipWorldLink
+0033d054:
+.word	g_CurrentScene
+.word	g_LoadScene
+.word	g_AnimsRunning
+.word	g_Paused
+.word	NetGame_
+.word	NetGame_
+.word	g_PausedWorld
+.word
+.word	g_SkipCutscene
+.float	g_CutsceneSkipFoward
+.word	g_Lags
+.word	g_NoGameScreen
+.word
+.dword	Music_Atlantis City
+.word
+.word
+.word
+.word
+.dword	Music_Atlantis Tower
+.word
+.word
+.word
+.word
+.dword	Music_China Outside
+.word
+.word
+.word
+.word
+.dword	Music_China Caves
+.word
+.word
+.word
+.word
+.dword	Music_Rome Outside
+.word
+.word
+.word
+.word
+.dword	Music_Rome Arena
+.word
+.word
+.word
+.word
+.dword	Music_Rome Neptune
+.word
+.word
+.word
+.word
+.dword	Music_Menu
+.word
+.word
+.word
+.word
+.dword	Music_Credits
+.word
+.word
+.word
+.word
+.dword	Music_Hidden
+.word
+.word
+.word
+.word
+.dword	Music_Killing Spree
+.word
+.word
+.word
+.word
+.dword
+
+00344170:
+.word	lang_Language
+
+00342618:
+.word	message_TextIDs
+
+003437a4:
+.word	RednerEngine_USB
+.word	RenderEngine_FrameRate
+.word	RenderEngine_Lights
+.word	RenderEngine_Instances
+.word	RenderEngine_GameItems
+.word	RenderEngine_Cameras
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	g_ScreenNumber
+.word	g_FadeIn
+.word	g_FramesSkip
+.word
+.word
+.word
+.word	g_FramesAnim
+.word
+.word
+.word
+.word
+.word
+.word	g_Frames2
+.word
+.word	GPU_Hang2
+.word	GPU_Hang1
+.word
+.word
+.word	g_Frames1
+.word
+.word
+.word	g_TextureQuality	;0 = SP; 1 = MP
+
+003439d8:
+.word	Rendering_Level
+.float	RenderingDist_Entities
+.float	RenderingDist_World
+.float	RenderingDist_LOD
+
+00344fc8:
+.word	Difficulties
+003b3d50:
+.byte	"Easy"
+.byte
+.byte
+.byte
+.word
+.byte	"Normal"
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte	"Hard"
+.byte
+.byte
+.byte
+.word
+.byte	"Serious"
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte	"%s%s"
+.byte
+.byte
+.byte
+
+00345234:
+.word	Cheat_AllWeapons
+.word	Cheat_GodMode
+.word	Cheat_InfiniteAmmo
+.word	isNextLevel
+
+003452b0:
+.word	Medals
+
+003454cc:
+.word	g_BloodyGibs	;0=Hippy; 1=Lots
+
+0036d3f0:
+.word	cdrom_ELF
+.word
+.word	Launch argument?
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Net_Callback
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Net_GameOver
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Net_OnlineState
+.word	Net_isMultiplayer
+.word
+.word
+.word
+.word	Net_GameRunning
+
+003b9bb0:
+.word	Keyboard
+
+0063cab0:
+.word	GamePointerAddr
+.word	GamePointerAddr
+
+#	- GAME SETUP
+00220620:
+.undef	Fun_ScreenManager
+
+00251ba0:
+.undef	TimeLimit
+
+0027c608:
+.undef	Fun_Difficulty
+0027c670:
+.undef	Fun_FriendlyFire
+0027c700:
+.undef	Fun_WeaponSet
+0027c780:
+.undef	Fun_AllowPowerUps
+
+0027c808:
+.undef	Fun_Rules
+.undef
+.undef
+.undef	// is Online
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	GM_SP
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	GM_Coop
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	GM_Fragmatch
+.undef
+.undef
+.undef
+.undef
+.undef	GM_Fragmatch_Online
+.undef
+.undef	GM_HTF
+.undef
+.undef
+.undef
+.undef
+.undef	GM_HTF_Online
+.undef
+.undef	GM_PTB
+.undef
+.undef
+.undef
+.undef
+.undef	GM_PTB_Online
+.undef	load MP rules
+
+
+003be580:
+.word	Rules
+
+#	-- ONLINE
+00293120:
+.undef	Fun_LoadConnection
+.undef
+.undef
+.undef
+.undef	Fun_SaveConnection
+
+002954a8:
+.undef	Fun_Net_MP_Save
+.undef
+.undef
+.undef
+.undef	Fun_Net_MP_Load
+002954f8:
+.undef	Fun_OnlineState
+
+0029a660:
+.undef	Fun_PlayerList_Clear
+0029a818:
+.undef	Fun_PlayerList_Populate
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// if v1 not 0, a0 = v0
+0029a850:
+.undef	Fun_PlayerList_Save
+0029a958:
+.undef	Player List Save
+
+
+00659810:
+.word	Net_PlayerList
+00655fb8:
+.word	Net_isConnected
+
+#	- LOADING SCENE
+0013f718:
+.undef	Fun_TexturesLoad
+
+00143d38:
+.undef	Fun_ResWorldMesh
+0014445c:
+.undef	// is not -1
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// is not -1
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// is not -1
+
+002418d0:
+.undef	PickupEffects
+00241964:
+.undef	Pickup Effects Quality
+002419b4:
+.undef	// check Gamemode
+
+002739c8:
+.undef	Fun_LoadLevel
+00273af8:
+.undef	Texture Quality Saving
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	is SinglePlayer
+.undef	is Online	;Texture Quality
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	is Multiplayer
+
+#	- GAMEPLAY
+001045a0:
+.undef	Fun_MessageLoad
+0011c568:
+.undef	Fun_TextAddr
+00254720:
+.undef	Fun_TextLoad
+
+00109f98:
+.undef	Fun_Gameplay
+
+0021b8f8:
+.undef	GameRun
+0021bb08:
+.undef	// freeze position
+0021bf20:
+.undef	// Disable AI
+.undef
+.undef
+.undef
+.undef
+.undef	Flying enabled
+0021c418:
+.undef	is Controller Connected
+
+#	-- PLAYER
+0014d0b0:
+.undef	Player_Position
+0014d414:
+.undef	position save Z-Axis
+
+001e2a68:
+.undef	Player_Warp	;Cooperative
+
+00204260:
+.undef	Fun_FallDamage
+002042b0:
+.undef	// is activated
+
+#	-- CHECKPOINT
+00202658:
+.undef	Checkpoint
+
+00211740:
+.undef	CHECKPOINT
+00211780:
+.undef	Checkpoint_Trigger
+00211868:
+.undef	Checkpoint_ExitCutscene
+0021189c:
+.undef	save Weapons Ammo
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Checkpoint_Return
+.undef	Checkpoint_Return
+
+00212bc8:
+.undef	Fun_SaveWpnsAmmo
+
+003b6bd0:
+.undef	CheckpointTriggers
+
+#	-- CUTSCENE
+0010fae8:
+.undef	Fun_GamePaused_Save
+.undef
+.undef
+.undef
+.undef	Fun_AnimsRunning_Save
+.undef
+.undef
+.undef
+.undef	Fun_NetGame_Save
+.undef
+.undef
+.undef
+.undef	Fun_NetGame_Save
+.undef
+.undef
+.undef
+.undef	Fun_PausedWorld_Save
+.undef
+.undef
+.undef
+.undef	Fun_RenderSkip_Begin
+0010fb78:
+.undef	Fun_RenderSkip_End
+
+001d43f0:
+.undef	CUTSCENE
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Cutscene_Trigger
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Cutscene_StartCutscene
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Cutscene_EndCutscene
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Cutscene_RequestEndCutscene
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Cutscene_SubtitleRequest
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Cutscene_Nope
+.undef	Cutscene_Go
+
+001d45d8:
+.undef	Fun_CutscenePlaying
+
+
+003b0880:
+.word	CutsceneTriggers
+
+#	-- GIBS
+00175070:
+.undef	is Not Frozen
+
+0023aed0:
+.undef	Fun_GibsModels
+
+0023b248:
+.undef	Fun_GibsType
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Fun_BloodyGibs
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// Frozen
+.undef
+.undef	// None
+
+
+003b8ec0:
+.word	GibsType
+
+#	-- MULTIPLAYER
+002216e8:
+.undef	Fun_SplitScreenCheck
+
+0027b598:
+.undef	Fun_SystemSetup.ScreenMode
+0027bb38:
+.undef	SysSetupScreen_SP/Coop
+.undef
+.undef	SysSetupScreen_Deathmatch
+.undef
+.undef	SysSetupScreen_CTF
+.undef
+.undef	SysSetupScreen_PTB
+0027bd34:
+.undef	SysSetupScreen_SP/Coop
+.undef
+.undef	SysSetupScreen_Deathmatch
+.undef
+.undef	SysSetupScreen_CTF
+.undef
+.undef	SysSetupScreen_PTB
+0027bd9c:
+.undef	ScreenMode_TwoPlayer
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ScreenMode_ThreePlayer
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ScreenMode_FourPlayer
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ScreenMode_Online
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	ScreenMode_OnePlayer
+
+0027d140:
+.undef	Fun_HudPosition
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// Y-Axis
+.undef
+.undef	is offline
+
+
+003be390:
+.word	SysSetupScreen_GM
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	SysSetupScreen_HUD
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	SysSetupScreen_Players
