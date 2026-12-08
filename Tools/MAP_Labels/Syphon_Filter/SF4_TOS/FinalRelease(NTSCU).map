@@ -482,6 +482,8 @@
 .undef	GetLobbyString	;14GuiLobbyScreenFQ214GuiLobbyScreen13LobbyStringIDPCcPCcPCcPCc
 
 #	GuiMissionSetup
+002a0dc0:
+.undef	SuccessLobbyConnect	;15GuiMissionSetupFv
 002a0f60:
 .undef	CreateMission	;15GuiMissionSetupFv
 002a1590:

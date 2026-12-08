@@ -1,5 +1,5 @@
 #	PS2 Memory Map
-#	Serious Sam: Next Encounter
+#	Serious Sam: Next Encounter (SLUS_209.07)
 
 00100000:
 .undef	indata
@@ -3291,3 +3291,1473 @@
 .word
 .word
 .word	SysSetupScreen_Players
+
+#	-- MULTIKILL
+00212220:
+.undef	Fun_MultikillReset
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// reset
+
+002122b0:
+.undef	Fun_MultikillEntry
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill1_Start
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill1_Add
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill1_KillingSpree
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill1_KillingSpreeStoreKills
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill1_Go
+
+00212490:
+.undef	Fun_Multikill
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill2_Start
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill2_Add
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill2_Fading
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill2_KillingSpreeActive
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill2_KillingSpreeEnding
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill2_KillingSpreeEnd
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	mk_AddingScore
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill2_KillingSpreeStoreKills
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Multikill2_Standby
+
+
+003b6c70:
+.word	Multikill1_0_Start
+.word	Multikill1_1_Add
+.word	Multikill1_2_Add
+.word	Multikill1_3_Add
+.word	Multikill1_4_Go
+.word	Multikill1_5_Go
+.word	Multikill1_6_SpreeStoreKills
+.word	Multikill1_7_SpreeStoreKills
+
+003b6d00:
+.word	Multikill2_0_Standby
+.word	Multikill2_1_Start
+.word	Multikill2_2_Add
+.word	Multikill2_3_Fading
+.word	Multikill2_4_SpreeActive
+.word	Multikill2_5_SpreeEnding
+.word	Multikill2_6_SpreeEnd
+.word	Multikill2_7_SpreeStoreKills
+
+#	-- PLAYER RESPAWN (SPAWN)
+001fc280:
+.undef	Fun_LoadCurrentAmmo
+001fc2a0:
+.undef	Fun_Respawn
+
+002261b8:
+.undef	Fun_WeaponSpawn
+0022625c:
+.undef	WeaponGet Second Deagle?
+00226358:
+.undef	// Has Weapon
+
+002263d0:
+.undef	Fun_PlayerSpawnType
+
+#	MENUS (GUI)
+002511d0:
+.undef	Num of Options (temp)	;Number of options
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// load max number of options
+
+00251a80:
+.undef	Fun_Menu_WriteOption
+
+00256020:
+.undef	Fun_LoadMenu2
+00256098:
+.undef	Fun_LoadMenu1
+
+002564e8:
+.undef	Fun_LoadMenuSound
+
+00256eb8:
+.undef	Fun_WriteGUIObject
+
+00267858:
+.undef	Fun_StartLevel
+002678f0:
+.undef	Fun_StartGame
+
+
+00255654:
+.undef	Menu_LoadGUI?
+00255744:
+.undef	Menus?
+002563d0:
+.undef	Menu_Load?
+
+
+003b9a70:
+.word	Menus_GUI?
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	Menus_Options/Online?
+
+#	- MOVEMENT
+00257058:
+.undef	Fun_LoadMenu
+
+0025bc90:
+.undef	Menu_UP
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Menu_DOWN
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Menu_LEFT
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Menu_RIGHT
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Menu_BACK	;TRIANGLE
+0025bd80:
+.undef	Fun_SelectMenu
+
+
+003ba2a0:
+.word	MenuMovement
+
+#	- FRONTEND
+00278fe0:
+.undef	load menu music
+
+00267330:
+.undef	Fun_FrontEnd
+002674dc:
+.undef	FrontEnd_MainMenu
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	FrontEnd_Cooperative
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	FrontEnd_Deathmatch
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	FrontEnd_Online
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	FrontEnd_Offline
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	FrontEnd_HoldTheFlag
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	FrontEnd_PassTheBomb
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	FrontEnd_BackToStagingArea
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	FrontEnd_Return
+
+
+003bb300:
+.word	GUIMenu0_MainMenu
+.word	GUIMenu1_Cooperative
+.word	GUIMenu2_Deathmatch
+.word	GUIMenu3_HoldTheFlag
+.word	GUIMenu4_PassTheBomb
+
+#	- MAIN MENU
+0025c608:
+.undef	WriteGUI_MainMenu
+0025c7e0:
+.undef	GUI_SamModel
+0025c8a0:
+.undef	GUI_SinglePlayer
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// false = SelectProfile
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// false = SelectLevel
+0025ca40:
+.undef	GUI_Multiplayer
+0025ca78:
+.undef	GUI_Online
+0025cb08:
+.undef	GUI_ProfileSettings
+0025cbb0:
+.undef	GUI_Credits
+
+#	- END GAME SCREEN
+00220be0:
+.undef	Statistics_Screen
+
+002705d0:
+.undef	Fun_EndScreen
+00270b5c:
+.undef	// check medal requirement
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	is Not Easy difficulty
+
+#	- SINGLE PLAYER
+0025d408:
+.undef	WriteGUI_SinglePlayer
+
+#	- MULTI PLAYER
+0025f320:
+.undef	WriteGUI_Multiplayer
+0025f46c:
+.undef	// host local game
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// host local game
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// host local game
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// host local game
+.undef	// host local game
+
+0025f910:
+.undef	LevelSet_Local
+
+0025f648:
+.undef	GameSetup.Local
+0025fe00:
+.undef	LocalMP_SelectProfiles
+002606f8:
+.undef	LocalMP_LockPlayer
+00260080:
+.undef	LocalMP_StartGame
+00260390:
+.undef	Fun_PlayersReady
+002608f8:
+.undef	Multiplayer_StartGame
+
+#	- ONLINE
+002171f8:
+.undef	Fun_ChatBox
+
+00260d68:
+.undef	WriteGUI_Online
+00261110:
+.undef	// Online LevelSet
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// Online LevelSet
+.undef
+.undef
+.undef
+.undef	// Online LevelSet
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// GameSetup.Online
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// GameSetup.Online
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// GameSetup.Online
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// GameSetup.Online
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// GameSetup.Online
+.undef
+.undef
+.undef
+.undef	// GameSetup.Online
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// Host Game
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// Host Game
+.undef
+.undef
+.undef
+.undef	// Host Game
+
+00264768:
+.undef	LevelSet_Online
+
+00264398:
+.undef	GameSetup.Online
+00264cd8:
+.undef	Online_JoinGame
+00264d10:
+.undef	Online_HostGame
+00261830:
+.undef	Online_StagingArea_Hosting
+00263cc0:
+.undef	Online_StartGame
+00262830:
+.undef	Online_StagingArea_LateJoin
+00263278:
+.undef	Online_StagingArea_LateJoin
+
+00264e38:
+.undef	Fun_NetGUI
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	NetGUI_InitNet
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	NetGUI_GameList
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	NetGUI_StagingArea
+.undef
+.undef
+.undef
+.undef
+.undef	NetGUI_JoiningStagingArea
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	NetGUI_HostingGame
+.undef
+.undef
+.undef	NetGUI_ConnectingToHost
+
+00264f40:
+.undef	NetMenus
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	NetMenu_
+.undef
+.undef
+.undef
+.undef	NetMenu_Access
+.undef
+.undef
+.undef
+.undef	NetMenu_InitInterface
+.undef
+.undef
+.undef
+.undef	NetMenu_Login
+.undef
+.undef
+.undef
+.undef	NetMenu_DNAS
+.undef
+.undef
+.undef
+.undef	NetMenu_
+.undef
+.undef
+.undef
+.undef	NetMenu_
+.undef
+.undef
+.undef
+.undef	NetMenu_DNAS_Result
+.undef
+.undef
+.undef
+.undef	NetMenu_DNAS_Shutdown
+.undef
+.undef
+.undef
+.undef	NetMenu_RetrieveGameList
+.undef
+.undef
+.undef
+.undef	NetMenu_GameList
+.undef
+.undef
+.undef
+.undef	NetMenu_GameList
+.undef
+.undef
+.undef
+.undef	NetMenu_StagingArea
+.undef
+.undef
+.undef
+.undef	NetMenu_StagingArea
+.undef
+.undef
+.undef
+.undef	NetMenu_StagingArea
+.undef
+.undef
+.undef
+.undef	NetMenu_JoiningStagingArea
+.undef
+.undef
+.undef
+.undef	NetMenu_
+.undef
+.undef
+.undef
+.undef	NetMenu_
+.undef
+.undef
+.undef
+.undef	NetMenu_HostingGame
+.undef
+.undef
+.undef
+.undef	NetMenu_Nothing
+.undef
+.undef
+.undef
+.undef	NetMenu_Nothing
+.undef
+.undef
+.undef
+.undef	NetMenu_ConnectingToHost
+.undef
+.undef
+.undef
+.undef	NetMenu_Nothing
+.undef
+.undef
+.undef
+.undef	NetMenu_Nothing
+.undef
+.undef
+.undef
+.undef	NetMenu_Connected
+.undef
+.undef	NetMenu_Exit
+
+00265138:
+.undef	GUI_OnlineMenus
+
+00265d48:
+.undef	Fun_GameStagingState
+
+002669b8:
+.undef	JR_RA
+.undef
+.undef	JR_RA
+00266a30:
+.undef	JR_RA
+.undef
+.undef	JR_RA
+
+002663b8:
+.undef	Fun_StagingArea1
+002666c8:
+.undef	Fun_StagingArea2
+00266728:
+.undef	Fun_StagingArea3
+00266770:
+.undef	Fun_JoiningStagingArea
+
+00294568:
+.undef	Fun_GameStaging
+
+002952f8:
+.undef	Fun_HostStartGame
+
+00295428:
+.undef	Fun_CheckLobbyState
+
+0029a550:
+.undef	Fun_SetLobbyGameStage
+
+002a0380:
+.undef	Return 1
+
+002a0528:
+.undef	Fun_NetFailed
+
+
+00355d74:
+.word	Online_LoadGUI
+.word	Online_ToLoadGUI
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word
+.word	DNAS
+
+003baee0:
+.word	NetGUI00_
+.word	NetGUI01_
+.word	NetGUI02_
+.word	NetGUI03_
+.word	NetGUI04_
+.word	NetGUI05_
+.word
+.word
+.word	NetMenu00_Exit
+.word	NetMenu01_
+.word	NetMenu02_Access
+.word	NetMenu03_InitInterface
+.word	NetMenu04_Login
+.word	NetMenu05_DNAS
+.word	NetMenu06_
+.word	NetMenu07_
+.word	NetMenu08_DNASResult
+.word	NetMenu09_DNASShutdown
+.word	NetMenu0A_RetrieveGameList
+.word	NetMenu0B_GameList
+.word	NetMenu0C_GameList
+.word	NetMenu0D_StagingArea
+.word	NetMenu0E_StagingArea
+.word	NetMenu0F_StagingArea
+.word	NetMenu10_JoiningStagingArea
+.word	NetMenu11_
+.word	NetMenu12_
+.word	NetMenu13_HostingGame
+.word	NetMenu14_Nothing
+.word	NetMenu15_Nothing
+.word	NetMenu16_ConnectingToHost
+.word	NetMenu17_Nothing
+.word	NetMenu18_Nothing
+.word	NetMenu19_Connected
+.word	NetMenu1A_Exit
+
+003c2f00:
+.word	NetMenuFail00_
+
+#	- PROFILE SETTINGS
+0020bcd0:
+.undef	Fun_Profiles
+
+00211450:
+.undef	Fun_PlayerModel
+
+00266ab8:
+.undef	WriteGUI_ProfileSettings	;also used for SP
+
+002201c8:
+.undef	PlayerProfiles.Profile
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	GameSetup.Player
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	MultiPlayerInfo.Model
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	NetworkProfiles.Profile0
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	is Online	;a1 = isMP
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	PlayerModel.Name
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	PlayerModel.SoundSet
+
+002205a0:
+.undef	Fun_LoadProfile2
+002207d0:
+.undef	Fun_LoadProfile1
+
+
+003b7bc0:
+.byte	"Name"
+
+#	- LEVEL VIEWER
+0025d720:
+.undef	WriteGUI_LevelViewer
+
+0025d9e0:
+.undef	LevelViewer
+0025e628:
+.undef	GUI_LevelViewer
+
+0025f0a8:
+.undef	Write_LevelViewer
+0025f1a0:
+.undef	// is Coop
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Write_LevelViewer_Return
+
+#	-- LEVELS (SET)
+00220958:
+.undef	Fun_LevelMax
+
+0025f1e0:
+.undef	Fun_LostLevels
+
+00274d48:
+.undef	Fun_LevelSetNumCheck
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// check if smaller than Max Number
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	// V0 = Level Name
+.undef	not valid
+
+00213ba0:
+.undef	Fun_NextLevel
+0027cdc0:
+.undef	Fun_LevelNext
+
+
+0036b388:
+.word	LevelSet_0
+0036b508:
+.word	LevelSet_1
+0036b550:
+.word	LevelSet_2
+0036b5d8:
+.word	LevelSet_3
+
+0036b680:
+.word	LevelSet0_MainLevels
+.word	LevelSet1_Multiplayer
+.word	LevelSet2_LostLevels
+.word	LevelSet3_Online
+.word	areEntitesActive
+
+003bcbf8:
+.word	LevelSet0_LevelsNumber
+.word	LevelSet1_LevelsNumber
+.word	LevelSet2_LevelsNumber
+.word	LevelSet3_LevelsNumber
+
+#	-- PAUSE MENU
+0026f2b8:
+.undef	WriteGUI_PauseMenu
+0026f3e8:
+.undef	PauseMenu
+
+#	UNLOCKABLES
+
+#	- CHEATS
+00164860:
+.undef	Fun_Cheat_Fly
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Fun_Cheat_Level
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Fun_Cheat_All
+
+0020d0c8:
+.undef	Fun_Cheats_Apply
+
+00212c70:
+.undef	Fun_CheatShowHideWeapon
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	Cheat_HideWeaponModel
+.undef
+.undef	Cheat_ShowWeaponModel
+.undef
+.undef
+.undef	Cheat_ShowWeaponModel
+.undef
+.undef
+.undef	Fun_Cheat_AllWeapons_Save
+.undef
+.undef
+.undef
+.undef	Fun_Cheat_GodMode_Save
+.undef
+.undef
+.undef
+.undef	Fun_Cheat_InfiniteAmmo_Save
+
+002702f8:
+.undef	Fun_Cheats
+
+#	- MEDALS
+002210e8:
+.undef	Fun_MedalLoad
+
+00221460:
+.undef	Fun_GoldMedals
+002214f0:
+.undef	// load score
+
+00221560:
+.undef	Fun_UnlockTable
+
+00271608:
+.undef	Fun_Medals
+00271668:
+.undef	// check medal requirement
+002716dc:
+.undef	is Not Easy difficulty

@@ -1,0 +1,147 @@
+#	PS2 Memory Map
+#	Serious Sam: Next Encounter (SLES_524.50/SLUS_209.07)
+
+#	CUSTOM
+000a0100:
+.undef	DoubleAmmo_Start
+.undef
+.undef
+.undef	DoubleAmmo_End
+.undef	DoubleMinions_Start
+.undef
+.undef
+.undef	DoubleMinions_End
+.byte	RandomMinionsIDs_Start
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte
+.byte	RandomMinionsIDs_End
+.word	JokerLevelChecker
+.word	JokerRandNumber
+000a0160:
+.undef	RandomItems_Start	;RandomItems2_Start
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	RandomItems_End
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	RandomItems2_End
+000a01e0:
+.undef	RandomMusic_Start
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	RandomMusic_End
+000a0240:
+.undef	RandomSpeech_Start
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	RandomSpeech_End
+000a02a0:
+.undef	RandomMinions_Start
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	RandomMinions_End
+000a0320:
+.undef	LevelChecker_Start
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef	LevelChecker_End

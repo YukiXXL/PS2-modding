@@ -219,6 +219,10 @@
 .undef	Fun_BooleanSave
 
 
+003a3190:
+.byte	"true"
+
+
 
 #	ENTITIES
 001046f8:
@@ -261,6 +265,8 @@
 .undef
 .undef	is other
 
+002760c8:
+.undef	Fun_EntityOtherLoad
 0027624c:
 .undef	e_Copier
 .undef
@@ -3353,36 +3359,383 @@
 
 00212100:
 .undef	Fun_MultikillEntry
-00212144:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill1_Start
-00212160:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill1_Add
-002121d4:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill1_KillingSpree
-0021229c:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill1_KillingSpreeStoreKills
-002122c4:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill1_Go
 
 002122e0:
 .undef	Fun_Multikill
-00212324:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill2_Start
-00212350:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill2_Add
-002123a4:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill2_Fading
-00212408:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill2_KillingSpreeActive
-00212468:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill2_KillingSpreeEnding
-00212504:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill2_KillingSpreeEnd
-002125bc:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	mk_AddingScore
-00212674:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill2_KillingSpreeStoreKills
-002126f8:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Multikill2_Standby
 
 
@@ -3436,10 +3789,10 @@
 002519e0:
 .undef	Fun_Menu_WriteOption
 
-00256048:
-.undef	Fun_LoadMenu1
 00255fd0:
 .undef	Fun_LoadMenu2
+00256048:
+.undef	Fun_LoadMenu1
 
 00256498:
 .undef	Fun_LoadMenuSound
@@ -3447,10 +3800,10 @@
 00256e68:
 .undef	Fun_WriteGUIObject
 
-00267cd8:
-.undef	Fun_StartGame
 00267c40:
 .undef	Fun_StartLevel
+00267cd8:
+.undef	Fun_StartGame
 
 
 00255604:
@@ -3459,6 +3812,7 @@
 .undef	Menus?
 00256380:
 .undef	Menu_Load?
+
 
 003ba540:
 .word	Menus_GUI?
@@ -3696,9 +4050,46 @@
 .undef	GUI_SamModel
 0025c908:
 .undef	GUI_SinglePlayer
-0025c934:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	// false = SelectProfile
-0025c9ac:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	// false = SelectLevel
 0025caa8:
 .undef	GUI_Multiplayer
@@ -3717,7 +4108,16 @@
 .undef	Fun_EndScreen
 00270f84:
 .undef	// check medal requirement
-00270fb0:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	is Not Easy difficulty
 
 #	- SINGLE PLAYER
@@ -4092,7 +4492,7 @@
 .undef	Fun_SetLobbyGameStage
 
 002a0e80:
-.undef	Fun v0 = 1
+.undef	Return 1
 
 002a1028:
 .undef	Fun_NetFailed
@@ -4166,11 +4566,35 @@
 
 00220018:
 .undef	PlayerProfiles.Profile
-00220040:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	GameSetup.Player
-00220068:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	MultiPlayerInfo.Model
-00220090:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	NetworkProfiles.Profile0
 .undef
 .undef
@@ -4181,15 +4605,40 @@
 .undef
 .undef
 .undef	is Online	;a1 = isMP
-002200e0:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	PlayerModel.Name
-00220128:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	PlayerModel.SoundSet
 
-00220620:
-.undef	Fun_LoadProfile1
 002203f0:
 .undef	Fun_LoadProfile2
+00220620:
+.undef	Fun_LoadProfile1
 
 
 003b8690:
@@ -4208,7 +4657,13 @@
 .undef	Write_LevelViewer
 0025f208:
 .undef	// is Coop
-0025f228:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Write_LevelViewer_Return
 
 #	-- LEVELS (SET)
@@ -4258,6 +4713,7 @@
 .word	LevelSet1_Multiplayer
 .word	LevelSet2_LostLevels
 .word	LevelSet3_Online
+.word	areEntitesActive
 
 003bd818:
 .word	LevelSet0_LevelsNumber
@@ -4309,7 +4765,16 @@
 
 00212ac0:
 .undef	Fun_CheatShowHideWeapon
-00212aec:
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
+.undef
 .undef	Cheat_HideWeaponModel
 .undef
 .undef	Cheat_ShowWeaponModel
@@ -4349,149 +4814,3 @@
 .undef	// check medal requirement
 00271b04:
 .undef	is Not Easy difficulty
-
-
-#	CUSTOM
-000a0100:
-.undef	DoubleAmmo_Start
-.undef
-.undef
-.undef	DoubleAmmo_End
-.undef	DoubleMinions_Start
-.undef
-.undef
-.undef	DoubleMinions_End
-.byte	RandomMinionsIDs_Start
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte
-.byte	RandomMinionsIDs_End
-.word	JokerLevelChecker
-.word	JokerRandNumber
-000a0160:
-.undef	RandomItems_Start	;RandomItems2_Start
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef	RandomItems_End
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef	RandomItems2_End
-000a01e0:
-.undef	RandomMusic_Start
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef	RandomMusic_End
-000a0240:
-.undef	RandomSpeech_Start
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef	RandomSpeech_End
-000a02a0:
-.undef	RandomMinions_Start
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef	RandomMinions_End
-000a0320:
-.undef	LevelChecker_Start
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef
-.undef	LevelChecker_End
