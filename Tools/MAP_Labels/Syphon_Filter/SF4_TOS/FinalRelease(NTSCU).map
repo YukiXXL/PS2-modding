@@ -704,6 +704,8 @@
 .undef	ThrowGrenade	;6cHumanFRC9cObjectIdRC7cVectorf
 001992b0:
 .undef	RequestEquipGoggles	;6cHumanFbb
+0019f450:
+.undef	DetectForAndHandleHarmfulFalls	;6cHumanFbb
 001a3780:
 .undef	HandleDoneDying	;6cHumanFv
 001a92a0:
@@ -1759,6 +1761,9 @@
 .byte	m_Adaptor	;4cDME
 004941a0:
 .byte	bRestart$11920
+
+0049cf18:
+.float	kVelocityForGoingIntoFall	;human_cc@
 
 004f7a50:
 .word	effects_10nSfxLoader
