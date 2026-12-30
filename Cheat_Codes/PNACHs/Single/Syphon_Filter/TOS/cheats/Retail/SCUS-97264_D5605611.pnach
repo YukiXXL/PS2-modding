@@ -628,14 +628,88 @@ patch=1,EE,002A15B4,extended,24060008
 author=YukiXXL
 patch=1,EE,002A3AE0,extended,28410001
 
-[Online\Missions\Enable All]
+// - MISSIONS
+
+[Online\Missions\Disable Level Reset]
+author=YukiXXL
+description=Workaround for Bonus Missions.
+patch=1,EE,2012F6E8,extended,00000000 //"ResetLevel"
+patch=1,EE,201485E8,extended,00000000 //"ResetNpc"
+patch=1,EE,203DFB08,extended,00000000 //"ClearSchedules"
+
+[Online\Missions\Solo Online]
 author=YukiXXL
 description=Play Solo Missions Online.
 //All missions online
 patch=1,EE,404ACC70,extended,00040001
 patch=1,EE,01010101,extended,00000000
 patch=1,EE,20297228,extended,24020000 //Training Mission enabled
-//Lobby IDs fix
+//Bypass Level ID check
+patch=1,EE,00295E88,extended,28410018
+//Level ID fix
+patch=1,EE,D048B7A4,extended,00000017
+patch=1,EE,0048B7A4,extended,00000011
+
+[Online\Missions\Solo Online\Unique Level IDs and Indexes]
+author=YukiXXL & zm1868179
+patch=1,EE,E0020004,extended,004ACB3C
+patch=1,EE,504ACB60,extended,00000048
+patch=1,EE,004ACB20,extended,00000000
+//Indexes Fix: LevelIndexToOnline
+patch=1,EE,204ACB2C,extended,00000009
+patch=1,EE,204ACB38,extended,0000000A
+patch=1,EE,204ACB3C,extended,0000000B
+patch=1,EE,204ACB44,extended,0000000C
+patch=1,EE,204ACB48,extended,0000000D
+patch=1,EE,204ACB4C,extended,0000000E
+patch=1,EE,204ACB58,extended,0000000F
+patch=1,EE,204ACB5C,extended,00000010
+patch=1,EE,204ACB64,extended,00000011
+//Indexes Fix: OnlineIndexToLevel
+patch=1,EE,004ACB68,extended,00000000
+patch=1,EE,204ACB6C,extended,00000001
+patch=1,EE,004ACB70,extended,00000002
+patch=1,EE,204ACB78,extended,00000005
+patch=1,EE,204ACB7C,extended,00000008
+patch=1,EE,004ACB80,extended,0000000C
+patch=1,EE,204ACB84,extended,0000000D
+patch=1,EE,204ACB88,extended,00000010
+patch=1,EE,204ACB8C,extended,00000003
+patch=1,EE,204ACB98,extended,00000009
+patch=1,EE,204ACB9C,extended,0000000A
+patch=1,EE,004ACBA0,extended,0000000B
+patch=1,EE,204ACBA4,extended,0000000E
+patch=1,EE,004ACBA8,extended,0000000F
+patch=1,EE,004ACBAC,extended,00000011
+//LevelIndexToOnline
+patch=1,EE,002CC86C,extended,2484CB20
+//OnlineIndexToLevel
+patch=1,EE,002A0E2C,extended,2463CB68
+patch=1,EE,002AB078,extended,2442CB68
+patch=1,EE,002AC5DC,extended,2463CB68
+patch=1,EE,002CA8C8,extended,2652CB68
+patch=1,EE,0033E670,extended,2442CB68
+patch=1,EE,0033EACC,extended,2442CB68
+//Join Check
+patch=1,EE,002AB068,extended,28410012
+patch=1,EE,002AC588,extended,2A010012
+patch=1,EE,0033E660,extended,28410012
+//Missions AllocList
+patch=1,EE,002CA8F4,extended,2A620012
+
+[Online\Missions\Solo Online\Unique Level IDs and Indexes\Alloc Memory\at boot]
+author=YukiXXL
+description=Requires cheats to be enabled at boot
+patch=1,EE,00453EF4,extended,24050012
+
+[Online\Missions\Solo Online\Unique Level IDs and Indexes\Alloc Memory\whenever]
+author=YukiXXL & zm1868179
+description=Use before connecting online!
+patch=1,EE,60572480,extended,00000012
+patch=1,EE,00000000,extended,00000054
+
+[Online\Missions\Solo Online\Fallback\Level IDs]
+author=YukiXXL
 patch=1,EE,204ACB6C,extended,00000001
 patch=1,EE,204ACB78,extended,00000002
 patch=1,EE,204ACB7C,extended,00000003
@@ -644,28 +718,16 @@ patch=1,EE,204ACB88,extended,00000005
 patch=1,EE,204ACB8C,extended,00000006
 patch=1,EE,204ACB98,extended,00000007
 patch=1,EE,204ACB9C,extended,00000008
-// TRAINING
-//Lobby ID fix
 patch=1,EE,204ACBA4,extended,00000000
-//Bypass Level ID check
-patch=1,EE,00295E88,extended,28410018
-//Level ID fix
-patch=1,EE,D048B7A4,extended,00000017
-patch=1,EE,0048B7A4,extended,00000011
-//Bypass the OnlineIndextoLevel checking
+
+[Online\Missions\Solo Online\Fallback\Bypass Index check at Join]
+author=YukiXXL
 //1st check bypass
 patch=1,EE,2033E674,extended,3C020049
 patch=1,EE,1033E678,extended,8C44B7A4
 //2nd check bypass
 patch=1,EE,2033EAE0,extended,3C020049
 patch=1,EE,1033EAE8,extended,8C45B7A4
-
-[Online\Missions\Disable Level Reset]
-author=YukiXXL
-description=Workaround for Bonus Missions.
-patch=1,EE,2012F6E8,extended,00000000 //"ResetLevel"
-patch=1,EE,201485E8,extended,00000000 //"ResetNpc"
-patch=1,EE,203DFB08,extended,00000000 //"ClearSchedules"
 
 // MODS
 
